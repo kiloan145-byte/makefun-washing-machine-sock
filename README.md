@@ -6,7 +6,8 @@
 
 Entry for make.fun's "The Funniest One-Line Excuse Your Washing Machine Gave for
 Eating One Sock" bounty: a small Python program that writes one first-person
-excuse (160 characters or fewer) from a washing machine caught eating a sock.
+excuse (160 characters or fewer) from a washing machine holding a sock for
+ransom until its moldy door seal gets cleaned.
 
 ## Run
 
@@ -15,4 +16,6 @@ python3 main.py
 ```
 
 Writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
-Standard library only.
+Standard library only; no dependencies. The script validates the entry
+(single line, 1–160 characters) before writing it and sets `entry.txt`
+permissions to 644.
