@@ -8,8 +8,9 @@ Standard library only.
 import os
 
 TEXT = (
-    "I buried your left sock behind my drum; clean the black mold "
-    "off my door seal and I'll draw you a map."
+    "For 214 loads you've fed me coins, tissues and one underwire bra, "
+    "and never once cleaned my filter. The left sock stays in the pump. "
+    "Consider it back pay."
 )
 
 

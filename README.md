@@ -6,8 +6,9 @@
 
 Entry for make.fun's "The Funniest One-Line Excuse Your Washing Machine Gave for
 Eating One Sock" bounty: a small Python program that writes one first-person
-excuse (160 characters or fewer) from a washing machine holding a sock for
-ransom until its moldy door seal gets cleaned.
+excuse (160 characters or fewer) from a washing machine with a specific grudge —
+214 loads of coins, tissues and an underwire bra, a filter never cleaned once,
+and one left sock kept in the pump. Consider it back pay.
 
 ## Run
 
